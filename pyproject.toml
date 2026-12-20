@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "parch-grub-fixer"
-version = "1.0.0"
+version = "2.0.0"
 description = "Detect Parch Linux installations and repair GRUB or perform a full system upgrade"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -14,7 +14,7 @@ authors = [
 ]
 keywords = ["parch", "arch", "grub", "bootloader", "recovery"]
 classifiers = [
-    "Environment :: Console",
+    "Environment :: X11 Applications :: GTK",
     "Operating System :: POSIX :: Linux",
     "Programming Language :: Python :: 3",
     "Topic :: System :: Boot",
@@ -26,7 +26,7 @@ dependencies = [
 ]
 
 [project.scripts]
-parch-grub-fixer = "parch_grub_fixer.cli:main"
+parch-grub-fixer = "parch_grub_fixer.launcher:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
